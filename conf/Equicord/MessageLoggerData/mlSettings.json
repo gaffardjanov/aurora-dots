@@ -1,0 +1,5 @@
+{
+    "logsDir": "/home/light/.config/Equicord/MessageLoggerData",
+    "imageCacheDir": "/home/light/.config/Equicord/MessageLoggerData/savedImages",
+    "attachmentFileExtensions": "png,jpg,jpeg,gif,webp,mp4,webm,mp3,ogg,wav"
+}

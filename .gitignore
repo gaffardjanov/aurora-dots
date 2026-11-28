@@ -1,0 +1,21 @@
+conf/Equicord/cache/
+conf/Equicord/settings/*.log
+conf/Equicord/**/Cache/
+conf/Equicord/**/Code Cache/
+conf/Equicord/**/GPUCache/
+
+conf/obsidian/Cache/
+conf/obsidian/Code Cache/
+conf/obsidian/GPUCache/
+conf/obsidian/Local Storage/
+conf/obsidian/Session Storage/
+conf/obsidian/blob_storage/
+conf/obsidian/*.log
+
+*.log
+.DS_Store
+
+conf/obsidian/*
+!conf/obsidian/obsidian.json
+
+conf/Equicord/equicord.asar

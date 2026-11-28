@@ -1,0 +1,11 @@
+local ws = require("scripts/ws").ws
+--- ws(монитор, номер)
+hl.on("hyprland.start", function()
+    hl.exec_cmd("hyprpaper"                                                        )
+    hl.exec_cmd("waybar"                                                           )
+    hl.exec_cmd("firefox-bin",                { workspace = ws(2, 1)              })
+    hl.exec_cmd("zedit",                      { workspace = ws(2, 2) .. " silent" })
+    hl.exec_cmd("obsidian",                   { workspace = ws(2, 3) .. " silent" })
+    hl.exec_cmd("discord & telegram-desktop", { workspace = ws(2, 4) .. " silent" })
+    hl.exec_cmd("spotify",                    { workspace = ws(1, 3) .. " silent" })
+end)
