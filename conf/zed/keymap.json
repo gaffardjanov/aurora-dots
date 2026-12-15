@@ -13,6 +13,15 @@
     },
   },
   {
+    "context": "Workspace",
+    "bindings": {
+      "alt-w": [
+        "task::Spawn",
+        { "task_name": "Compile, Run, and Extra Commands" },
+      ],
+    },
+  },
+  {
     "context": "Editor && vim_mode == insert",
     "bindings": {
       // "j k": "vim::NormalBefore"
@@ -21,25 +30,25 @@
   {
     "context": "Workspace",
     "bindings": {
-      "ctrl-alt-b": "workspace::ToggleLeftDock"
-    }
+      "ctrl-alt-b": "workspace::ToggleLeftDock",
+    },
   },
   {
     "context": "Workspace",
     "unbind": {
-      "ctrl-b": "workspace::ToggleLeftDock"
-    }
+      "ctrl-b": "workspace::ToggleLeftDock",
+    },
   },
   {
     "context": "Workspace",
     "bindings": {
-      "ctrl-b": "workspace::ToggleRightDock"
-    }
+      "ctrl-b": "workspace::ToggleRightDock",
+    },
   },
   {
     "context": "Workspace",
     "unbind": {
-      "ctrl-alt-b": "workspace::ToggleRightDock"
-    }
-  }
+      "ctrl-alt-b": "workspace::ToggleRightDock",
+    },
+  },
 ]

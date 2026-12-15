@@ -41,7 +41,7 @@
             "enabled": false
         },
         "MessageEventsAPI": {
-            "enabled": false
+            "enabled": true
         },
         "MessagePopoverAPI": {
             "enabled": false
@@ -122,7 +122,7 @@
             "enabled": false
         },
         "CallTimer": {
-            "enabled": false
+            "enabled": true
         },
         "CharacterCounter": {
             "enabled": false
@@ -447,7 +447,8 @@
             "enabled": false
         },
         "SilentTyping": {
-            "enabled": true
+            "enabled": true,
+            "hideDmListTypingIndicators": false
         },
         "SortFriends": {
             "enabled": false
@@ -966,7 +967,7 @@
         },
         "Questify": {
             "enabled": false,
-            "migrationVersion": 1
+            "migrationVersion": 2
         },
         "QuickThemeSwitcher": {
             "enabled": false
@@ -1213,6 +1214,15 @@
         },
         "BetterYouTubeEmbeds": {
             "enabled": false
+        },
+        "EditUsers": {
+            "enabled": false
+        },
+        "BetterTimeMention": {
+            "enabled": true
+        },
+        "OpenInMpv": {
+            "enabled": false
         }
     },
     "uiElements": {
@@ -1230,7 +1240,8 @@
         "authenticated": false,
         "url": "https://cloud.equicord.org/",
         "settingsSync": false,
-        "settingsSyncVersion": 1795466357416
+        "settingsSyncVersion": 1796403900904
     },
-    "enableBackgroundRendering": false
+    "enableBackgroundRendering": false,
+    "disableBackgroundOptimization": true
 }

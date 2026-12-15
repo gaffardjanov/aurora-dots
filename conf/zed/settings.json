@@ -7,24 +7,43 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "vim": {
+    "cursor_shape": {},
+    "show_edit_predictions_in_normal_mode": false,
+    "use_smartcase_find": true,
+    "toggle_relative_line_numbers": false,
+    "default_mode": "insert",
+  },
+  "vim_mode": false,
+  "languages": {
+    "C++": {
+      "tab_size": 2,
+      "inlay_hints": {
+        "enabled": true,
+        "show_parameter_hints": true,
+        "show_type_hints": true,
+      },
+    },
+  },
+  "format_on_save": "on",
   "terminal": {
-    "dock": "left"
+    "dock": "left",
   },
   "cli_default_open_behavior": "new_window",
   "project_panel": {
-    "dock": "right"
+    "dock": "right",
   },
   "outline_panel": {
-    "dock": "left"
+    "dock": "left",
   },
   "collaboration_panel": {
-    "dock": "right"
+    "dock": "right",
   },
   "git_panel": {
-    "dock": "right"
+    "dock": "right",
   },
   "diagnostics": {
-    "button": false
+    "button": false,
   },
   "autosave": "on_window_change",
   "agent": {
@@ -32,16 +51,16 @@
     "dock": "left",
     "button": false,
     "favorite_models": [],
-    "model_parameters": []
+    "model_parameters": [],
   },
   "base_keymap": "Zed",
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
-    "anthropic_retention": false
+    "anthropic_retention": false,
   },
   "session": {
-    "trust_all_worktrees": true
+    "trust_all_worktrees": true,
   },
   "icon_theme": "Material Icon Theme",
   "lsp_document_colors": "background",
