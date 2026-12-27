@@ -1,4 +1,4 @@
 mainMod     = "SUPER"
 terminal    = "kitty"
 fileManager = "thunar"
-menu        = "hyprlauncher"
+menu        = "panel-toggle launcher"
