@@ -90,6 +90,11 @@ hl.window_rule({ match = { title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.
 --- auto pin
 hl.window_rule({ match = { title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.*)$" }, pin = true })
 
+--- freesm-launcher (minecraft)
+hl.window_rule({ match = { title = ".* — Freesm Launcher Spruce 3.1.0" }, center = true })
+hl.window_rule({ match = { title = ".* — Freesm Launcher Spruce 3.1.0" }, size = { "(monitor_w*0.9)", "(monitor_h*0.9)" } })
+
+
 hl.window_rule({
     match = { class = "dev.zed.Zed" },
     workspace = ws(2, 2),
